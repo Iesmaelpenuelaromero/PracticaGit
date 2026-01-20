@@ -1,4 +1,4 @@
-sumar(inta a, int b){
+sumar(int a, int b){
 
     
 }
